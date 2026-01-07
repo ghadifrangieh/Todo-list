@@ -1,0 +1,27 @@
+.header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.header-title{ margin:0; font-size: 26px; }
+.header-sub{ margin: 6px 0 0; opacity: 0.75; font-size: 13px; }
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .header-title {
+    font-size: 22px;
+  }
+
+  .btn-ghost {
+    width: 100%;
+    text-align: center;
+  }
+}

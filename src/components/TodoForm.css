@@ -1,0 +1,38 @@
+.todoform{
+  display:flex;
+  gap: 10px;
+  margin: 14px 0 10px;
+}
+
+.todoform-input{
+  flex:1;
+  padding: 12px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  outline: none;
+  background: #0b1427;
+  color: white;
+}
+
+.todoform-btn{
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: #2b72ff;
+  color: white;
+  font-weight: 600;
+}
+@media (max-width: 600px) {
+  .todoform {
+    flex-direction: column;
+  }
+
+  .todoform-input {
+    font-size: 16px; /* prevents iOS zoom */
+  }
+
+  .todoform-btn {
+    width: 100%;
+  }
+}

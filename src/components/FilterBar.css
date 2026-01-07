@@ -1,0 +1,66 @@
+.toolbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 12px;
+  margin: 12px 0;
+  flex-wrap: wrap;
+}
+
+.filters{
+  display:flex;
+  gap: 8px;
+}
+
+.filter-btn{
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.filter-btn.active{
+  background: rgba(43,114,255,0.22);
+  border-color: rgba(43,114,255,0.55);
+  opacity: 1;
+}
+
+.meta{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  opacity: 0.9;
+}
+
+.left{ font-size: 13px; opacity: 0.85; }
+
+.btn-danger{
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 99, 99, 0.35);
+  background: rgba(255, 99, 99, 0.12);
+  color: #ffd1d1;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .filters {
+    justify-content: space-between;
+  }
+
+  .filter-btn {
+    flex: 1;
+  }
+
+  .meta {
+    justify-content: space-between;
+  }
+}
